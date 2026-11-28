@@ -9,7 +9,7 @@ export type GlossaryCategory = {
   terms: GlossaryEntry[];
 };
 
-// Source: LAY/ERD glossary — 17-chapter financial literacy base,
+// Source: LAY/ERD glossary 17-chapter financial literacy base,
 // reorganized by subject, with "Layered Take" commentary added where
 // Tayo's AML/security background genuinely adds insight (not every term has one).
 // VERIFY before shipping: LEAP, PYF, and Fast-Track Debt need confirmation
@@ -49,7 +49,7 @@ export const glossary: GlossaryCategory[] = [
       {
         term: "Transfer",
         definition: "Moving money between accounts or institutions.",
-        layeredTake: "This is the term most people never think twice about — until they need to explain one to a bank's fraud team. Transfer patterns are one of the first things AML monitoring looks at: not the transfer itself, but the *shape* of a person's transfer behavior over time. Sudden changes in size, frequency, or destination are what get flagged — not the individual transaction.",
+        layeredTake: "This is the term most people never think twice about until they need to explain one to a bank's fraud team. Transfer patterns are one of the first things AML monitoring looks at: not the transfer itself, but the *shape* of a person's transfer behavior over time. Sudden changes in size, frequency, or destination are what get flagged not the individual transaction.",
       },
     ],
   },
@@ -640,7 +640,7 @@ export const glossary: GlossaryCategory[] = [
       {
         term: "DeFi (Decentralized Finance)",
         definition: "Financial services built on blockchain without traditional intermediaries.",
-        layeredTake: "From a security perspective, \"no intermediary\" also means \"no fraud desk to call.\" Traditional finance's fraud controls exist precisely because a trusted third party can freeze, reverse, or investigate a transaction. DeFi's appeal and its risk are the same feature — remove that layer, and you also remove the safety net.",
+        layeredTake: "From a security perspective, \"no intermediary\" also means \"no fraud desk to call.\" Traditional finance's fraud controls exist precisely because a trusted third party can freeze, reverse, or investigate a transaction. DeFi's appeal and its risk are the same feature remove that layer, and you also remove the safety net.",
       },
       {
         term: "Fiat Currency",
@@ -747,7 +747,7 @@ export const glossary: GlossaryCategory[] = [
       {
         term: "Digital Estate",
         definition: "Digital accounts and assets that need managing after death or incapacity.",
-        layeredTake: "This is the estate-planning term most people ignore completely, and it's the one closest to my actual work. Passwords, crypto wallets, cloud storage, social accounts — none of that transfers automatically the way a house or bank account does. If nobody has access or instructions, it's often just gone.",
+        layeredTake: "This is the estate-planning term most people ignore completely, and it's the one closest to my actual work. Passwords, crypto wallets, cloud storage, social accounts none of that transfers automatically the way a house or bank account does. If nobody has access or instructions, it's often just gone.",
       },
       {
         term: "Durable Power of Attorney",
