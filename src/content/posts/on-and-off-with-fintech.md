@@ -11,7 +11,7 @@ It started for real in March 2024, when I got hired as an Anti-Money Laundering 
 
 That's when it clicked for me: it doesn't matter what position you're in  analyst, teller, engineer, marketer, whatever you need to understand personal finance. Not as a nice-to-have. As a baseline. I had a front-row seat to that lesson, and it was hard to unsee.
 
-Here's the "off" part of the on-and-off, though. I'd had an interest in this space before the AML job even started. But between school and everything else competing for my attention, that interest kept getting shelved. Not abandoned — just paused, over and over, until "later" became a pattern instead of a plan.
+Here's the "off" part of the on-and-off, though. I'd had an interest in this space before the AML job even started. But between school and everything else competing for my attention, that interest kept getting shelved. Not abandoned just paused, over and over, until "later" became a pattern instead of a plan.
 
 I also had a completely different project sitting in the background this whole time: LAY/ERD. Originally, it wasn't about finance at all  it started as an idea for an independent clothing line. At some point I realized the name didn't need to stay attached to clothes. What I actually wanted to build was something about perspective  how people make decisions, why they make the ones they do, and how to make better ones. So LAY/ERD became a blog, a place to give advice, built around the same realization the AML job handed me: understanding your money isn't optional, and most of us never got taught how.
 
