@@ -6,4 +6,4 @@ ticker: "EXPL"
 call: "Long"
 ---
 
-PITCHES is where I make the case for or against holding something — the thesis, the risks, and the reasoning laid out so you can judge it yourself. This is a placeholder entry; replace it with a real pitch whenever you're ready.
+PITCHES is where I make the case for or against holding something the thesis, the risks, and the reasoning laid out so you can judge it yourself. This is a placeholder entry; replace it with a real pitch whenever you're ready.
